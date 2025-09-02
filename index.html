@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Quote Generator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="quote-box">
+            <div class="quote-content">
+            <div class="category-filter">
+              <select id="category-select">
+                <option value="all">All</option>
+                <option value="inspiration">Inspiration</option>
+                <option value="motivation">Motivation</option>
+                <option value="funny">Funny</option>
+              </select>
+            </div>
+            <div class="search-bar">
+              <input id="search-input" type="text" placeholder="Search quotes...">
+              <button id="search-btn">Search</button>
+            </div>
+                <i class="fas fa-quote-left"></i>
+                <p id="quote-text">Click the button to generate a quote!</p>
+            </div>
+            <div class="quote-author"><!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Random Quote Generator</title>
+                <link rel="stylesheet" href="styles.css">
+                <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+            </head>
+            <body>
+                <div class="container">
+                    <div class="quote-box">
+                        <div class="quote-content"><!-- Add this code above the quote-box div -->
+                        <div class="category-filter">
+                          <!-- <select id="category-select">
+                            <option value="all">All</option>
+                            <option value="inspiration">Inspiration</option>
+                            <option value="motivation">Motivation</option>
+                            <option value="funny">Funny</option>
+                          </select> -->
+                <p id="author-text">- Author</p>
+            </div>
+            <div class="controls">
+                <button id="new-quote" class="btn">
+                    <i class="fas fa-sync-alt"></i> New Quote
+                </button>
+                <button id="share-quote" class="btn">
+                    <i class="fas fa-share-alt"></i> Share
+                </button>
+                <div class="source-toggle">
+                    <label class="switch">
+                        <input type="checkbox" id="source-toggle">
+                        <span class="slider round"></span>
+                    </label>
+                    <span id="source-label">Using API</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <p>Made with <i class="fas fa-heart"></i> for inspiration</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html> 
